@@ -1,0 +1,285 @@
+[
+  {
+    "id": "1",
+    "area": "EL MORRO",
+    "provincia": "MONTE CRISTI",
+    "tipo": "monumento_natural",
+    "descripcion": "Saliente rocoso costero con valor histórico y ecológico.",
+    "ubicacion": "Sabaneta, Monte Cristi",
+    "superficie": "12 km²",
+    "imagen": "https://vanguardiadelpueblo.do/wp-content/uploads/2021/10/20211010_131907.jpg",
+    "latitud": 19.884,
+    "longitud": -71.654
+  },
+  {
+    "id": "2",
+    "area": "PARQUE NACIONAL LOS HAITISES",
+    "provincia": "SAMANÁ",
+    "tipo": "parque_nacional",
+    "descripcion": "Zona de manglares y mogotes rica en biodiversidad.",
+    "ubicacion": "Bahía de Samaná",
+    "superficie": "160 km²",
+    "imagen": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/03/c6/b8/los-haitises.jpg?w=1400&h=-1&s=1",
+    "latitud": 19.14,
+    "longitud": -69.294
+  },
+  {
+    "id": "3",
+    "area": "PICO DUARTE",
+    "provincia": "LA VEGA",
+    "tipo": "refugio_vida_silvestre",
+    "descripcion": "La montaña más alta del Caribe, con ecosistemas de altura.",
+    "ubicacion": "Cordillera Central",
+    "superficie": "Área protegida montañosa",
+    "imagen": "https://imagenes.hoy.com.do/files/image_media_main_desktop/uploads/2025/11/05/690c19a272629.jpeg",
+    "latitud": 18.86,
+    "longitud": -70.436
+  },
+  {
+    "id": "4",
+    "area": "RESERVA CIENTÍFICA LOMA CIBAO",
+    "provincia": "SANTIAGO",
+    "tipo": "reserva_cientifica",
+    "descripcion": "https://www.accionverde.com/wp-content/uploads/2011/08/loma-quita-espuela.png",
+    "ubicacion": "Santiago",
+    "superficie": "20 km²",
+    "imagen": "",
+    "latitud": 19.45,
+    "longitud": -70.69
+  },
+  {
+    "id": 4,
+    "nombre": "Parque Nacional Jaragua",
+    "provincia": "Pedernales",
+    "categoria": "Parque Nacional",
+    "descripcion": "Parte clave de la Reserva de la Biosfera Jaragua-Bahoruco-Enriquillo. Incluye Bahía de las Águilas.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Bahia_de_las_Aguilas.jpg",
+    "lat": 17.88,
+    "lng": -71.51
+  },
+  {
+    "id": 5,
+    "nombre": "Parque Nacional Valle Nuevo",
+    "provincia": "Constanza",
+    "categoria": "Parque Nacional",
+    "descripcion": "Conocido como la 'Madre de las Aguas', posee clima frío, pinos y numerosos manantiales.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/09/Valle_Nuevo_Constanza.jpg",
+    "lat": 18.783,
+    "lng": -70.65
+  },
+  {
+    "id": 6,
+    "nombre": "Reserva Científica Ébano Verde",
+    "provincia": "Constanza / La Vega",
+    "categoria": "Reserva Científica",
+    "descripcion": "Área creada para proteger el raro árbol ébano verde y su entorno montañoso.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Reserva_Ebano_Verde.jpg",
+    "lat": 18.87,
+    "lng": -70.55
+  },
+  {
+    "id": 7,
+    "nombre": "Parque Nacional Monte Cristi",
+    "provincia": "Monte Cristi",
+    "categoria": "Parque Nacional",
+    "descripcion": "Famoso por El Morro, sus manglares, salinas y áreas áridas.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/49/El_Morro_Monte_Cristi.jpg",
+    "lat": 19.855,
+    "lng": -71.65
+  },
+  {
+    "id": 8,
+    "nombre": "Parque Nacional José Armando Bermúdez",
+    "provincia": "La Vega",
+    "categoria": "Parque Nacional",
+    "descripcion": "Incluye el Pico Duarte, la montaña más alta del Caribe.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pico_Duarte_view.jpg",
+    "lat": 19.083,
+    "lng": -70.95
+  },
+  {
+    "id": 9,
+    "nombre": "Parque Nacional José del Carmen Ramírez",
+    "provincia": "San Juan / Azua",
+    "categoria": "Parque Nacional",
+    "descripcion": "Parte del sistema montañoso central, ofrece rutas hacia el Pico Duarte.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Cordillera_Central_RD.jpg",
+    "lat": 19.0,
+    "lng": -71.0
+  },
+  {
+    "id": 10,
+    "nombre": "Parque Nacional Isla Cabritos",
+    "provincia": "Independencia",
+    "categoria": "Parque Nacional",
+    "descripcion": "Ubicado dentro del Lago Enriquillo, hogar del cocodrilo americano.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lake_Enriquillo.jpg",
+    "lat": 18.55,
+    "lng": -71.7
+  },
+
+  {
+    "id": 11,
+    "nombre": "Monumento Natural Salto El Limón",
+    "provincia": "Samaná",
+    "categoria": "Monumento Natural",
+    "descripcion": "Uno de los saltos más visitados del país, rodeado de bosque tropical.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Salto_El_Limon_Samana.jpg",
+    "lat": 19.3,
+    "lng": -69.38
+  },
+
+  {
+    "id": 12,
+    "nombre": "Parque Nacional Laguna Redonda y Limón",
+    "provincia": "El Seibo",
+    "categoria": "Parque Nacional",
+    "descripcion": "Lagunas costeras rodeadas de manglares, hogar de aves migratorias.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Laguna_Limon.jpg",
+    "lat": 19.0,
+    "lng": -69.23
+  },
+
+  {
+    "id": 13,
+    "nombre": "Parque Nacional Submarino La Caleta",
+    "provincia": "Santo Domingo",
+    "categoria": "Parque Nacional",
+    "descripcion": "Conocido para buceo, posee arrecifes, barcos hundidos y biodiversidad marina.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/8/82/La_Caleta_RD.jpg",
+    "lat": 18.45,
+    "lng": -69.68
+  },
+
+  {
+    "id": 14,
+    "nombre": "Monumento Natural Las Dunas de Baní",
+    "provincia": "Peravia",
+    "categoria": "Monumento Natural",
+    "descripcion": "Dunas arenosas gigantes únicas en el Caribe.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/03/Dunas_de_Bani.jpg",
+    "lat": 18.233,
+    "lng": -70.333
+  },
+
+  {
+    "id": 15,
+    "nombre": "Parque Nacional Armando Bermúdez",
+    "provincia": "La Vega",
+    "categoria": "Parque Nacional",
+    "descripcion": "Área protegida que forma parte de la Cordillera Central.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cordillera_Central_RD2.jpg",
+    "lat": 19.1,
+    "lng": -70.75
+  },
+
+  {
+    "id": 16,
+    "nombre": "Monumento Natural Cabo Francés Viejo",
+    "provincia": "María Trinidad Sánchez",
+    "categoria": "Monumento Natural",
+    "descripcion": "Acantilados con vista panorámica al Atlántico.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cabo_Frances_Viejo.jpg",
+    "lat": 19.35,
+    "lng": -69.83
+  },
+
+  {
+    "id": 17,
+    "nombre": "Parque Nacional Cabo Cabrón",
+    "provincia": "Samaná",
+    "categoria": "Parque Nacional",
+    "descripcion": "Zona montañosa con acantilados y vegetación densa.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/6/65/Cabo_Cabron.jpg",
+    "lat": 19.25,
+    "lng": -69.35
+  },
+
+  {
+    "id": 18,
+    "nombre": "Monumento Natural Cueva de las Maravillas",
+    "provincia": "San Pedro de Macorís",
+    "categoria": "Monumento Natural",
+    "descripcion": "Famosa cueva con pictografías taínas y formaciones impresionantes.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Cueva_de_las_Maravillas.jpg",
+    "lat": 18.45,
+    "lng": -69.33
+  },
+
+  {
+    "id": 19,
+    "nombre": "Parque Nacional Nalga de Maco",
+    "provincia": "San José de Ocoa",
+    "categoria": "Parque Nacional",
+    "descripcion": "Montañas abruptas con vegetación endémica.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Nalga_de_Maco.jpg",
+    "lat": 18.7,
+    "lng": -70.5
+  },
+
+  {
+    "id": 20,
+    "nombre": "Parque Nacional Cabo Rojo - Pedernales",
+    "provincia": "Pedernales",
+    "categoria": "Parque Nacional",
+    "descripcion": "Playas vírgenes de arena blanca y aguas cristalinas.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cabo_Rojo_Pedernales.jpg",
+    "lat": 17.9,
+    "lng": -71.65
+  },
+
+  {
+    "id": 21,
+    "nombre": "Parque Nacional Aniana Vargas",
+    "provincia": "Cotuí",
+    "categoria": "Parque Nacional",
+    "descripcion": "Área boscosa alrededor de la presa de Hatillo.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hatillo_dam.jpg",
+    "lat": 19.0,
+    "lng": -70.15
+  },
+
+  {
+    "id": 22,
+    "nombre": "Monumento Natural Saltos de Jima",
+    "provincia": "Bonao",
+    "categoria": "Monumento Natural",
+    "descripcion": "Cascadas en la Cordillera Central.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Salto_de_Jima.jpg",
+    "lat": 18.84,
+    "lng": -70.37
+  },
+
+  {
+    "id": 23,
+    "nombre": "Parque Nacional Cabo Engaño",
+    "provincia": "La Altagracia",
+    "categoria": "Parque Nacional",
+    "descripcion": "Área costera protegida cerca de Punta Cana.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cabo_Enga%C3%B1o.jpg",
+    "lat": 18.6,
+    "lng": -68.33
+  },
+
+  {
+    "id": 24,
+    "nombre": "Monumento Natural Cayo Siete Hermanos",
+    "provincia": "Monte Cristi",
+    "categoria": "Monumento Natural",
+    "descripcion": "Grupo de cayos al norte de Monte Cristi, ricos en fauna marina.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Siete_Hermanos_Cays.jpg",
+    "lat": 19.88,
+    "lng": -71.72
+  },
+
+  {
+    "id": 25,
+    "nombre": "Monumento Natural Isla Catalina",
+    "provincia": "La Romana",
+    "categoria": "Monumento Natural",
+    "descripcion": "Pequeña isla paradisíaca ideal para snorkel y buceo.",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Catalina_Island_Dominican_Republic.jpg",
+    "lat": 18.38,
+    "lng": -68.85
+  }
+]
